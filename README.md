@@ -1,6 +1,6 @@
-# PM Brief Translator
+# PRD Decoder
 
-**A content design tool that translates PM feature briefs into structured content implications — before you write a single word.**
+**A content design tool that decodes PRDs into structured content implications — before you write a single word.**
 
 Built by a content designer, for content designers. Powered by Claude (Anthropic).
 
@@ -66,8 +66,8 @@ The five output categories map to the real questions a senior content designer a
 
 ```bash
 # Clone the repo
-git clone https://github.com/YOUR_USERNAME/pm-brief-translator.git
-cd pm-brief-translator
+git clone https://github.com/YOUR_USERNAME/prd-decoder.git
+cd prd-decoder
 
 # Install dependencies
 npm install
@@ -88,7 +88,7 @@ The output goes to `/dist` — deploy it anywhere that serves static files (Verc
 
 ### Deploy to Vercel (one click)
 
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/YOUR_USERNAME/pm-brief-translator)
+[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/YOUR_USERNAME/prd-decoder)
 
 ---
 
@@ -119,7 +119,7 @@ The prompt is intentionally kept in a separate file so it's easy to find, edit, 
 ## Project structure
 
 ```
-pm-brief-translator/
+prd-decoder/
 ├── src/
 │   ├── App.jsx          # Main UI component
 │   ├── prompt.js        # Claude system prompt (edit this to customise behaviour)

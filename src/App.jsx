@@ -206,10 +206,10 @@ export default function App() {
           }}>⟶</div>
           <div>
             <h1 style={{ margin: 0, fontSize: "22px", fontWeight: 700, color: "#F0F0F0", letterSpacing: "-0.02em" }}>
-              PM Brief Translator
+              PRD Decoder
             </h1>
             <p style={{ margin: "4px 0 0", fontSize: "14px", color: "#666", lineHeight: 1.5 }}>
-              Upload a product brief. Get every content implication before you write a single word.
+              Upload a PRD. Get every content implication before you write a single word.
             </p>
           </div>
         </div>
@@ -421,7 +421,7 @@ export default function App() {
             fontFamily: "'DM Mono', monospace", fontSize: "11px",
             color: "#333", letterSpacing: "0.05em"
           }}>
-            POWERED BY CLAUDE · PM BRIEF TRANSLATOR
+            POWERED BY CLAUDE · PRD DECODER
           </div>
         </div>
       )}

@@ -1,7 +1,7 @@
 {
-  "name": "pm-brief-translator",
+  "name": "prd-decoder",
   "version": "1.0.0",
-  "description": "An AI-powered tool that translates PM feature briefs into structured content design implications.",
+  "description": "An AI-powered tool that decodes PRDs into structured content design implications.",
   "type": "module",
   "scripts": {
     "dev": "vite",
